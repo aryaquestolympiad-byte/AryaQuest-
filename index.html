@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b49">
+<title>AryaQuest | Learn • Practice • Excel</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><img src="assets/aryaquest-logo.png" alt="AryaQuest logo"></a>
+  <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#classes">Classes</a><a href="#practice">Free Practice</a><a href="#store">Sample Papers</a><a href="#booklets">Booklets</a><a href="#payment">Payment</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-copy"><span class="eyebrow">OLYMPIAD LEARNING • CLASSES 1–8</span>
+ <h1>Learn. Practice.<br><em>Excel.</em></h1>
+ <p>Build confidence with class-wise English, Maths, Science and Reasoning Olympiad practice and sample papers.</p>
+ <div class="actions"><a class="btn primary" href="#practice">Start Free Practice</a><a class="btn light" href="#store">Explore Sample Papers</a></div>
+ <div class="mini-points"><span>✦ Class-wise learning</span><span>✦ OMR-style practice</span><span>✦ Clear explanations</span></div></div>
+ <div class="hero-art"><div class="orbit">π&nbsp; ∑ &nbsp;⚛ &nbsp;🧪</div><div class="book">📚</div><div class="student">🎓</div><div class="float f1">＋</div><div class="float f2">÷</div><div class="float f3">★</div></div>
+</section>
+<section class="stats"><div><b>8</b><span>Classes</span></div><div><b>4</b><span>Olympiad subjects</span></div><div><b>FREE</b><span>Practice attempts</span></div><div><b>₹15</b><span>Per sample paper</span></div></section>
+<section class="section" id="classes"><div class="section-head"><span class="eyebrow">CHOOSE YOUR LEVEL</span><h2>Explore by Class</h2><p>Choose a class to find its subject-wise learning material.</p></div><div class="class-grid" id="classGrid"></div></section>
+<section class="section tinted" id="subjects"><div class="section-head"><span class="eyebrow">FOUR SUBJECT AREAS</span><h2>Learn across subjects</h2></div><div class="subject-grid">
+ <article class="subject"><div class="emoji">🔤</div><h3>English</h3><p>Vocabulary, grammar, comprehension and language skills.</p></article>
+ <article class="subject"><div class="emoji">📐</div><h3>Mathematics</h3><p>Numbers, patterns, geometry and logical calculations.</p></article>
+ <article class="subject"><div class="emoji">🔬</div><h3>Science</h3><p>Living world, materials, energy and scientific thinking.</p></article>
+ <article class="subject"><div class="emoji">🧩</div><h3>Reasoning</h3><p>Patterns, sequences, puzzles and analytical thinking.</p></article>
+</div></section>
+<section class="section" id="practice"><div class="section-head"><span class="eyebrow">NO-COST LEARNING</span><h2>Free Practice Zone</h2><p>Try this sample demo quiz. Official practice papers will be published by the administrator.</p></div>
+ <div class="practice-card"><div><span class="pill">DEMO QUIZ</span><h3>Quick Maths Practice</h3><p>Answer 3 sample questions and see your score instantly.</p><label for="classSelect">Select class</label><select id="classSelect"><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option></select><button class="btn primary" id="startQuiz">Start Demo Practice</button></div>
+ <div class="quiz" id="quiz" hidden><div id="question"></div><div id="options"></div><button class="btn primary" id="nextQ">Next</button><p id="result" aria-live="polite"></p></div></div>
+</section>
+<section class="section tinted" id="store"><div class="section-head"><span class="eyebrow">PREPARE WITH CONFIDENCE</span><h2>Olympiad Sample Papers</h2><p>Original papers uploaded and managed by AryaQuest Admin.</p></div>
+ <div class="price-grid"><article class="price-card"><span class="pill">INDIVIDUAL</span><h3>Single Sample Paper</h3><div class="price">₹15</div><p>One class and subject-specific PDF paper.</p><a class="btn primary" href="#payment">View Payment Details</a></article>
+ <article class="price-card featured"><span class="pill gold">BEST VALUE</span><h3>Five-Paper Booklet</h3><div class="price">₹59</div><p>Five papers bundled into one subject booklet.</p><a class="btn primary" href="#payment">View Payment Details</a></article></div>
+ <div class="notice">Paper listings will appear here after the secure Admin upload system is connected. Papers beyond the first five published slots will display “Coming Soon”.</div>
+</section>
+<section class="section" id="booklets"><div class="section-head"><span class="eyebrow">SUBJECT-WISE COLLECTIONS</span><h2>Subject Booklets</h2><p>Five-paper collections for focused Olympiad preparation.</p></div><div class="booklet-grid"><div>📘 <b>English Booklet</b><small>Classes 1–8 • ₹59</small></div><div>📙 <b>Maths Booklet</b><small>Classes 1–8 • ₹59</small></div><div>📗 <b>Science Booklet</b><small>Classes 1–8 • ₹59</small></div><div>📕 <b>Reasoning Booklet</b><small>Classes 1–8 • ₹59</small></div></div></section>
+<section class="section payment-section" id="payment"><div class="payment-copy"><span class="eyebrow">SIMPLE PAYMENT</span><h2>Scan & Pay</h2><p>Use the AryaQuest QR code for UPI payment only after confirming the recipient and amount in your payment app.</p><p class="notice">Important: This displayed QR is static. A successful scan or uploaded screenshot does not automatically verify payment or unlock a paper. Secure payment-gateway verification must be integrated before selling downloads.</p><h3>Pricing</h3><p><b>Single paper: ₹15</b><br><b>Five-paper booklet: ₹59</b></p></div><div class="qr-card"><img src="assets/aryaquest-payment-qr.jpg" alt="AryaQuest payment QR code"><b>ARYAQUEST OLYMPIAD</b><span>Scan & Pay using UPI</span></div></section>
+<section class="section tinted" id="included"><div class="section-head"><span class="eyebrow">WHAT'S INCLUDED</span><h2>Designed for meaningful practice</h2></div><div class="included-grid"><div>✓ Subject-wise papers</div><div>✓ OMR-style answer sheets</div><div>✓ Answer keys</div><div>✓ Explanations</div><div>✓ Class-wise organization</div><div>✓ Download history (after account setup)</div></div></section>
+<section class="section" id="student"><div class="section-head"><span class="eyebrow">STUDENT DETAILS</span><h2>Get started</h2><p>Demo form only. Connect a secure backend before collecting or storing student details.</p></div><form class="student-form" id="studentForm"><label>Name<input required maxlength="80" placeholder="Student name"></label><label>Class<select required><option value="">Select class</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option></select></label><label>City<input required maxlength="80" placeholder="City"></label><button class="btn primary">Continue</button><p id="formMessage" aria-live="polite"></p></form></section>
+</main>
+<footer><img src="assets/aryaquest-logo.png" alt="AryaQuest"><p>Learn • Practice • Excel.</p><div><a href="#included">What's Included</a><a href="#payment">Payment</a><a href="#student">Student Details</a></div><small>© <span id="year"></span> AryaQuest. All rights reserved. Visitor counter and official legal policies will be connected before public launch.</small></footer>
+<script src="script.js"></script>
+</body></html>
